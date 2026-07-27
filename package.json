@@ -1,11 +1,23 @@
 {
   "name": "cesium-webpack-plugin",
   "version": "1.0.0",
-  "description": "CesiumJs plugin for webpack",
+  "description": "CesiumJS plugin for webpack",
   "main": "index.js",
   "repository": "https://github.com/prolincur/cesium-webpack-plugin",
-  "author": "Prolincur Technologies",
+  "homepage": "https://github.com/prolincur/cesium-webpack-plugin#readme",
+  "bugs": "https://github.com/prolincur/cesium-webpack-plugin/issues",
+  "keywords": [
+    "webpack",
+    "webpack-plugin",
+    "cesium",
+    "cesiumjs",
+    "resium"
+  ],
+  "author": "Prolincur Technologies (https://prolincur.com)",
   "license": "MIT",
+  "engines": {
+    "node": ">=18.12.0"
+  },
   "files": [
     "index.js"
   ],

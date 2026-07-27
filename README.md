@@ -28,7 +28,7 @@ module.exports = {
 };
 ```
 
-### 3. Congratulations! 🎉
+### 3. Congratulations
 
 Set up is complete! Enjoy your Cesium life.
 

@@ -101,7 +101,11 @@ class CesiumWebpackPlugin {
         compiler.options.module.rules.push({
           test: /.js$/,
           enforce: "pre",
-          include: path.resolve(__dirname, cesiumSource),
+          // Resolve against the consumer's project root (compiler.context),
+          // not this plugin's own __dirname — cesiumSource is a path relative
+          // to the app's node_modules, and CopyWebpackPlugin's `from` above
+          // resolves the same way implicitly via its own context default.
+          include: path.resolve(compiler.context, cesiumSource),
           sideEffects: false,
           use: [
             {
