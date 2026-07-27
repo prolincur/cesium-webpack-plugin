@@ -1,0 +1,25 @@
+{
+  "name": "cesium-webpack-plugin",
+  "version": "1.0.0",
+  "description": "CesiumJs plugin for webpack",
+  "main": "index.js",
+  "repository": "https://github.com/prolincur/cesium-webpack-plugin",
+  "author": "Prolincur Technologies",
+  "license": "MIT",
+  "files": [
+    "index.js"
+  ],
+  "dependencies": {
+    "copy-webpack-plugin": "^12.0.2",
+    "html-webpack-tags-plugin": "^3.0.2"
+  },
+  "peerDependencies": {
+    "webpack": "^5.0.0"
+  },
+  "devDependencies": {
+    "webpack": "^5.0.0"
+  },
+  "optionalDependencies": {
+    "strip-pragma-loader": "*"
+  }
+}
